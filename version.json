@@ -1,1 +1,5 @@
-{"version": "1.26", "date": "Dec 2, 2026", "note": "Remember sign-in, password manager support, and show-password option."}
+{
+ "version": "1.27",
+ "date": "2026-12-02",
+ "note": "Org tree jump to Lookup/chart; admin Edit button in Lookup; edit person images"
+}
