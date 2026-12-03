@@ -1,8 +1,8 @@
 {
- "version": "1.42",
+ "version": "1.43",
  "date": "2026-12-03",
- "note": "Change the lock option; password rule 6 + special",
+ "note": "Announcement banner, email buttons for users",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "7b6d79897563a786e7f922b99f8b7871979ce544e87ecc7051bc9770b6bf2c93",
+ "sha256": "0313003939bee4569bf50f82cc4b2f239f5811b151f248c29f2d04b62f605790",
  "parts": 3
 }
