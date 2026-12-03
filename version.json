@@ -1,8 +1,8 @@
 {
- "version": "1.49",
+ "version": "1.50",
  "date": "2026-12-03",
- "note": "Update button downloads the new app file",
+ "note": "Profiles: pick a person to fill name, Bengal ID, email",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "f51670b135033794233c388b2c9ca2f56e6b4fe5c4c7cc5275d703d0e0175281",
+ "sha256": "bb68cee34197f97cf7d44bdac22815292544fa9de45197053ab9a3a5663e9c60",
  "parts": 3
 }
