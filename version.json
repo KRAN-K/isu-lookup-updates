@@ -1,8 +1,8 @@
 {
- "version": "1.50",
+ "version": "1.51",
  "date": "2026-12-03",
- "note": "Profiles: pick a person to fill name, Bengal ID, email",
+ "note": "Fix: find people who only have a roster email",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "bb68cee34197f97cf7d44bdac22815292544fa9de45197053ab9a3a5663e9c60",
+ "sha256": "59446e6ed0e53e03f9e5f199a51df2cf2fc167c0f2b6c85ecbd3a99da064b553",
  "parts": 3
 }
