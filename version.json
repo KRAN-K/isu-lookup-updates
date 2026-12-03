@@ -1,8 +1,8 @@
 {
- "version": "1.55",
+ "version": "1.56",
  "date": "2026-12-03",
- "note": "Small test release",
+ "note": "Save password button under Set password",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "c532bf4dba38cb741829e826193f6abf06de85420fe7ffe37c1c806b7f33bcb6",
+ "sha256": "db66e81038be9c0278fd6000a47ed59d9e9e878b801fedea84194a11144df86f",
  "parts": 3
 }
