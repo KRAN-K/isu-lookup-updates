@@ -1,7 +1,8 @@
 {
- "version": "1.35",
+ "version": "1.36",
  "date": "2026-12-03",
  "note": "Updates download inside the app; browser download link",
- "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.html",
- "sha256": "8014e8e566d94dd8ec879c040d8752024f6e73229999a20317f672183dc917b8"
+ "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
+ "sha256": "688dc3839b60976d5aa213b4285aa027b1964e0d47f178f60278a0cae547a076",
+ "parts": 3
 }
