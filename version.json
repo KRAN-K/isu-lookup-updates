@@ -1,5 +1,7 @@
 {
- "version": "1.34",
- "date": "2026-12-02",
- "note": "Sharper photos, tap to enlarge"
+ "version": "1.35",
+ "date": "2026-12-03",
+ "note": "Updates download inside the app; browser download link",
+ "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.html",
+ "sha256": "8014e8e566d94dd8ec879c040d8752024f6e73229999a20317f672183dc917b8"
 }
