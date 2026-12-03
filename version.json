@@ -1,5 +1,5 @@
 {
- "version": "1.31",
+ "version": "1.32",
  "date": "2026-12-02",
- "note": "Locked down: file encrypted, admin-only sensitive data"
+ "note": "Photo gap fixed; password rule labels"
 }
