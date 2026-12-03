@@ -1,8 +1,8 @@
 {
- "version": "1.52",
+ "version": "1.53",
  "date": "2026-12-03",
- "note": "Short download link",
+ "note": "Admins: Show login",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "886e678fa7347d7f12106778e252b4779e03f0b5d941c9e7ad9bd1e0a4e5ff52",
+ "sha256": "c13bdc7fb559fd30b10f0601f69541b987064e489df50918e83e2366647eecd9",
  "parts": 3
 }
