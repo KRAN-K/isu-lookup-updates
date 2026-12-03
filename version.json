@@ -1,8 +1,8 @@
 {
- "version": "1.37",
+ "version": "1.38",
  "date": "2026-12-03",
- "note": "Dark theme default",
+ "note": "Android app starts dark",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "43a13ee876ab2a7347c18015969514232b8a047debea242809b5250ef1f2bdf9",
+ "sha256": "d7f478d562314b1b07c751a2922c3cd4c0a236b7c8e8b23036806a6e7702f8cc",
  "parts": 3
 }
