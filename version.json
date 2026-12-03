@@ -1,8 +1,8 @@
 {
- "version": "1.39",
+ "version": "1.40",
  "date": "2026-12-03",
- "note": "Cleaner Lookup cards",
+ "note": "Status check boxes in Lookup",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "736c5e943284404caad2c104a1f2358d9da2bbca0fe7473a0bdb32792df767a8",
+ "sha256": "3faf6e409c266dac54efec04e7b7eef3bd23b88212b05e6df16a03175e8b9732",
  "parts": 3
 }
