@@ -1,8 +1,8 @@
 {
- "version": "1.54",
+ "version": "1.55",
  "date": "2026-12-03",
- "note": "HTML updates its own file in place",
+ "note": "Small test release",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "8e5b563bc6c116b8123a43212aff37fc418e0a8592834eb48fdb0687471a6501",
+ "sha256": "c532bf4dba38cb741829e826193f6abf06de85420fe7ffe37c1c806b7f33bcb6",
  "parts": 3
 }
