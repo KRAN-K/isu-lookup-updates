@@ -1,8 +1,8 @@
 {
- "version": "1.51",
+ "version": "1.52",
  "date": "2026-12-03",
- "note": "Fix: find people who only have a roster email",
+ "note": "Short download link",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "59446e6ed0e53e03f9e5f199a51df2cf2fc167c0f2b6c85ecbd3a99da064b553",
+ "sha256": "886e678fa7347d7f12106778e252b4779e03f0b5d941c9e7ad9bd1e0a4e5ff52",
  "parts": 3
 }
