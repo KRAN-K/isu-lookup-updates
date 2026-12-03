@@ -1,8 +1,8 @@
 {
- "version": "1.45",
+ "version": "1.47",
  "date": "2026-12-03",
- "note": "Email lookup, attachments, key-control signature",
+ "note": "Fix update restart, auto email, big attachments",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "d3b7f1527896d1b7f5ba58837a1cfd0b89f194116b88aa92ca48bb47397c7b17",
+ "sha256": "b3db56e125ce3d4587b93c350c692bcb040231e992741363f69df84a51501583",
  "parts": 3
 }
