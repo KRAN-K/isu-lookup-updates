@@ -1,8 +1,8 @@
 {
- "version": "1.36",
+ "version": "1.37",
  "date": "2026-12-03",
- "note": "Updates download inside the app; browser download link",
+ "note": "Dark theme default",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "688dc3839b60976d5aa213b4285aa027b1964e0d47f178f60278a0cae547a076",
+ "sha256": "43a13ee876ab2a7347c18015969514232b8a047debea242809b5250ef1f2bdf9",
  "parts": 3
 }
