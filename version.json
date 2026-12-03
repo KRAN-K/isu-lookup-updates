@@ -1,8 +1,8 @@
 {
- "version": "1.40",
+ "version": "1.42",
  "date": "2026-12-03",
- "note": "Status check boxes in Lookup",
+ "note": "Change the lock option; password rule 6 + special",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "3faf6e409c266dac54efec04e7b7eef3bd23b88212b05e6df16a03175e8b9732",
+ "sha256": "7b6d79897563a786e7f922b99f8b7871979ce544e87ecc7051bc9770b6bf2c93",
  "parts": 3
 }
