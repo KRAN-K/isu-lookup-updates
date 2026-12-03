@@ -1,8 +1,8 @@
 {
- "version": "1.48",
+ "version": "1.49",
  "date": "2026-12-03",
- "note": "User profiles: full name and email",
+ "note": "Update button downloads the new app file",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "36ce4a8f7fe98119e1b0e51712693e7eb183526b253a9c524bb7fa711511d3f1",
+ "sha256": "f51670b135033794233c388b2c9ca2f56e6b4fe5c4c7cc5275d703d0e0175281",
  "parts": 3
 }
