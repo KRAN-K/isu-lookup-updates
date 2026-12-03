@@ -1,5 +1,5 @@
 {
- "version": "1.29",
+ "version": "1.30",
  "date": "2026-12-02",
- "note": "Sign-in required to see anything"
+ "note": "User list syncs from GitHub; stronger passwords"
 }
