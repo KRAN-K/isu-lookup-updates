@@ -1,8 +1,8 @@
 {
- "version": "1.60",
+ "version": "1.61",
  "date": "2026-12-07",
- "note": "Fix: Table (everyone) tab showed 0 people; it now lists everyone",
+ "note": "Fix: Update this file recovers when the remembered file is missing",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "ba8d181482d4f5b17d839c54e91ec15f89e913886df051bd8762ddc33e20420b",
+ "sha256": "85801799b4d7996409d32766f4428d2dbbc1a797b091b5c7c9d5c1c4c950b1f8",
  "parts": 3
 }
