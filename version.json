@@ -1,8 +1,8 @@
 {
- "version": "1.58",
- "date": "2026-12-03",
- "note": "Status filter drop-down; owner account protected",
+ "version": "1.59",
+ "date": "2026-12-07",
+ "note": "Fix: Table (everyone) tab fills in by itself after sign-in",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "2befdfc0d1940f2a29c9cf43eab5b303ffac40d83ebe13a620f7f26683b7844a",
+ "sha256": "af00b4d0425af4d1215cee1608bf0b5c07197f152d4884fe50f2fb8443147026",
  "parts": 3
 }
