@@ -1,8 +1,8 @@
 {
- "version": "1.59",
+ "version": "1.60",
  "date": "2026-12-07",
- "note": "Fix: Table (everyone) tab fills in by itself after sign-in",
+ "note": "Fix: Table (everyone) tab showed 0 people; it now lists everyone",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "af00b4d0425af4d1215cee1608bf0b5c07197f152d4884fe50f2fb8443147026",
+ "sha256": "ba8d181482d4f5b17d839c54e91ec15f89e913886df051bd8762ddc33e20420b",
  "parts": 3
 }
