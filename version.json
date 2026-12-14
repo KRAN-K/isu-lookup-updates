@@ -1,8 +1,8 @@
 {
- "version": "1.62",
+ "version": "1.63",
  "date": "2026-12-14",
- "note": "Active employee list refreshed.",
+ "note": "People no longer on the active employee list (and not retired) are now marked TERMINATED, with the date.",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "9dd207ade5a5fcb60c6bdd1ffeada75682fdfbd879b86ef734ac745a6a707aac",
+ "sha256": "8ecc4e8ec0eefc61187691d22b6e582cdc7fb9c290eb7e8e5da6a7a523b6b6b1",
  "parts": 3
 }
