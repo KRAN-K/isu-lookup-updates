@@ -1,8 +1,8 @@
 {
- "version": "1.61",
- "date": "2026-12-07",
- "note": "Fix: Update this file recovers when the remembered file is missing",
+ "version": "1.62",
+ "date": "2026-12-14",
+ "note": "Active employee list refreshed.",
  "url": "https://raw.githubusercontent.com/KRAN-K/isu-lookup-updates/app/app.part",
- "sha256": "85801799b4d7996409d32766f4428d2dbbc1a797b091b5c7c9d5c1c4c950b1f8",
+ "sha256": "9dd207ade5a5fcb60c6bdd1ffeada75682fdfbd879b86ef734ac745a6a707aac",
  "parts": 3
 }
